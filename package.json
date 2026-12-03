@@ -1,0 +1,7 @@
+{
+  "name": "kaspersky-vpn-vs-roxi",
+  "private": true,
+  "scripts": {
+    "build": "true"
+  }
+}
